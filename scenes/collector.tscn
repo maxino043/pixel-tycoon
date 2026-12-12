@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://8t7u6js7edct"]
+
+[ext_resource type="Script" uid="uid://dxllnye7amc2h" path="res://scripts/collector.gd" id="1_ab70d"]
+[ext_resource type="Texture2D" uid="uid://td7a2n1ytfmj" path="res://assets/Tycoon-collector.png" id="2_o6fmf"]
+
+[node name="Area2D" type="Area2D" unique_id=354664422]
+script = ExtResource("1_ab70d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=869983541]
+texture = ExtResource("2_o6fmf")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=775141994]
+polygon = PackedVector2Array(-15, 9, -16, 10, -16, 16, 8, 16, 8, 2, -4, 2, -6, 3, -6, 5, -9, 7, -10, 8, -13, 9)

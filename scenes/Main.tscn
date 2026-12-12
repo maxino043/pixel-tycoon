@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://vagrvcifdxmy"]
+
+[ext_resource type="PackedScene" uid="uid://ds7uwdfe44hos" path="res://scenes/dropper.tscn" id="1_rvslj"]
+[ext_resource type="PackedScene" uid="uid://wejm52j1ss5e" path="res://scenes/belt.tscn" id="3_0bbpv"]
+[ext_resource type="PackedScene" uid="uid://cij6kr6vfr6f0" path="res://scenes/player.tscn" id="4_nxtc6"]
+[ext_resource type="PackedScene" uid="uid://8t7u6js7edct" path="res://scenes/collector.tscn" id="4_rarhs"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_qlg0r"]
+
+[node name="Game" type="Node2D" unique_id=1790239209]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=383334015]
+position = Vector2(578, 646)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2088346874]
+position = Vector2(-6, 0)
+shape = SubResource("WorldBoundaryShape2D_qlg0r")
+
+[node name="StaticBody2D2" parent="." unique_id=1973042743 instance=ExtResource("1_rvslj")]
+position = Vector2(483, 609)
+
+[node name="Player" parent="." unique_id=887617166 instance=ExtResource("4_nxtc6")]
+position = Vector2(497, 560)
+
+[node name="belt" parent="." unique_id=1764059015 instance=ExtResource("3_0bbpv")]
+position = Vector2(674, 639)
+rotation = -3.1415925
+
+[node name="Area2D" parent="." unique_id=354664422 instance=ExtResource("4_rarhs")]
+position = Vector2(689, 631)

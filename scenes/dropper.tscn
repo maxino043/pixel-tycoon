@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ds7uwdfe44hos"]
+
+[ext_resource type="Texture2D" uid="uid://h2qh1r4yr04s" path="res://assets/Droppers/Tycoon-dropper-v0-1.png" id="1_dr6wv"]
+[ext_resource type="Script" uid="uid://c4weqlddlf2ar" path="res://scripts/dropper.gd" id="1_y3qni"]
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1973042743]
+script = ExtResource("1_y3qni")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1373876019]
+texture = ExtResource("1_dr6wv")
+
+[node name="SpawnMark" type="Marker2D" parent="." unique_id=1780223047]
+position = Vector2(16, -6)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=961604864]
+polygon = PackedVector2Array(-29, -14, -23, -9, -23, 12, -30, 20, -31, 20, -31, 31, -1, 31, -1, 19, -4, 19, -8, 13, -8, -10, -6, -17, 1, -19, 2, -20, 8, -20, 8, -18, 10, -16, 22, -16, 24, -18, 24, -20, 28, -20, 30, -22, 30, -28, 28, -30, -26, -30, -27, -30, -29, -28)

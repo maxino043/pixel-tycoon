@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cij6kr6vfr6f0"]
+
+[ext_resource type="Texture2D" uid="uid://cw0v3egqkgwh2" path="res://assets/Tycoon-player.png" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://cc0gopiety3er" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="PackedScene" uid="uid://ddp0qq26tl64j" path="res://scenes/control.tscn" id="2_qhqgy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3vyb7"]
+size = Vector2(14, 27)
+
+[node name="Player" type="CharacterBody2D" unique_id=887617166]
+script = ExtResource("1_g2els")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=250420044]
+zoom = Vector2(2.5, 2.5)
+
+[node name="CanvasGroup" type="CanvasGroup" parent="Camera2D" unique_id=1589750453]
+texture_filter = 1
+
+[node name="Control" parent="Camera2D/CanvasGroup" unique_id=1885927448 instance=ExtResource("2_qhqgy")]
+texture_filter = 2
+offset_top = -129.0
+offset_bottom = -129.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1330766432]
+texture = ExtResource("1_3vyb7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=333202920]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_3vyb7")

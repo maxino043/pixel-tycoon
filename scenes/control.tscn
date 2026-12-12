@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://ddp0qq26tl64j"]
+
+[ext_resource type="Script" uid="uid://cilvligggrkk6" path="res://scripts/money_display.gd" id="1_5p55f"]
+[ext_resource type="FontFile" uid="uid://b6pia0lnwbl43" path="res://assets/fonts/PixelatedEleganceRegular-ovawB.ttf" id="1_r67kn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_80u0l"]
+font = ExtResource("1_r67kn")
+
+[node name="Control" type="Control" unique_id=1885927448]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=1826910968]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -46.0
+offset_right = 46.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "Money: ------"
+label_settings = SubResource("LabelSettings_80u0l")
+horizontal_alignment = 1
+script = ExtResource("1_5p55f")

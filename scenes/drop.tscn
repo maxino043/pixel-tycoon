@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cmid0ckg264sa"]
+
+[ext_resource type="Texture2D" uid="uid://bsnku4fjmsacj" path="res://assets/Tycoon-drop.png" id="1_8gqc7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rarhs"]
+radius = 5.0
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=2089987662]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1241170642]
+texture = ExtResource("1_8gqc7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1433748606]
+shape = SubResource("CircleShape2D_rarhs")
