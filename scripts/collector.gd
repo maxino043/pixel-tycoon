@@ -5,6 +5,7 @@ func _ready():
 
 func _on_body_entered(body):
 	if body is RigidBody2D:
-		Global.money += 10
+		var value = body.get_meta("value", 10)
+		Global.money += value
 		body.queue_free()
 		Global.save_game()

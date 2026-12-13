@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://ck5358ro6ljx4"]
 
 [ext_resource type="Texture2D" uid="uid://gwcckdooi1b1" path="res://assets/Tycoon-buyer-animation.png" id="1_0rqgk"]
+[ext_resource type="Script" uid="uid://cj42suuc3pb8k" path="res://scripts/buyer.gd" id="1_t4glw"]
+[ext_resource type="FontFile" uid="uid://b6pia0lnwbl43" path="res://assets/fonts/PixelatedEleganceRegular-ovawB.ttf" id="3_yjywy"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_t4glw"]
 atlas = ExtResource("1_0rqgk")
@@ -34,21 +36,49 @@ animations = [{
 "texture": SubResource("AtlasTexture_1ucfg")
 }],
 "loop": 0,
-"name": &"default",
+"name": &"touch",
 "speed": 8.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r23y5"]
 size = Vector2(26, 7.5)
 
+[sub_resource type="LabelSettings" id="LabelSettings_rarhs"]
+font = ExtResource("3_yjywy")
+font_size = 10
+
 [node name="Buyer" type="Area2D" unique_id=1223759728]
+script = ExtResource("1_t4glw")
+metadata/dropper_index = 1
+metadata/dropper_value = 10
+metadata/time_for_drop = 3.0
+metadata/price = 100
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2097408579]
 position = Vector2(0, -4)
 sprite_frames = SubResource("SpriteFrames_kbiro")
-frame = 3
-frame_progress = 1.0
+animation = &"touch"
+metadata/dropper_index = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1856099683]
 position = Vector2(0, 0.25)
 shape = SubResource("RectangleShape2D_r23y5")
+
+[node name="SpawnMark" type="Marker2D" parent="." unique_id=81260513]
+
+[node name="Control" type="Control" parent="." unique_id=1804011967]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -20.0
+offset_top = -45.0
+offset_right = 20.0
+offset_bottom = -5.0
+
+[node name="Label" type="Label" parent="Control" unique_id=492209175]
+layout_mode = 0
+offset_left = -17.0
+offset_top = 6.0
+offset_right = 127.0
+offset_bottom = 29.0
+text = "Price: {price}"
+label_settings = SubResource("LabelSettings_rarhs")

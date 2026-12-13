@@ -6,6 +6,10 @@
 radius = 5.0
 
 [node name="RigidBody2D" type="RigidBody2D" unique_id=2089987662]
+z_index = 1
+collision_layer = 16
+collision_mask = 12
+metadata/value = 0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1241170642]
 texture = ExtResource("1_8gqc7")

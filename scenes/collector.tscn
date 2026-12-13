@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://td7a2n1ytfmj" path="res://assets/Tycoon-collector.png" id="2_o6fmf"]
 
 [node name="Area2D" type="Area2D" unique_id=354664422]
+collision_layer = 8
+collision_mask = 16
 script = ExtResource("1_ab70d")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=869983541]

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cilvligggrkk6" path="res://scripts/money_display.gd" id="1_5p55f"]
 [ext_resource type="FontFile" uid="uid://b6pia0lnwbl43" path="res://assets/fonts/PixelatedEleganceRegular-ovawB.ttf" id="1_r67kn"]
+[ext_resource type="Script" uid="uid://crf0kvfner36d" path="res://scripts/reset_button.gd" id="3_brbbq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_80u0l"]
 font = ExtResource("1_r67kn")
@@ -28,3 +29,14 @@ text = "Money: ------"
 label_settings = SubResource("LabelSettings_80u0l")
 horizontal_alignment = 1
 script = ExtResource("1_5p55f")
+
+[node name="Button" type="Button" parent="." unique_id=773523452]
+texture_filter = 1
+layout_mode = 0
+offset_left = -232.0
+offset_top = 2.0
+offset_right = -73.0
+offset_bottom = 33.0
+action_mode = 0
+text = "RESET SAVED DATA!"
+script = ExtResource("3_brbbq")

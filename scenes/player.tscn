@@ -8,7 +8,9 @@
 size = Vector2(14, 27)
 
 [node name="Player" type="CharacterBody2D" unique_id=887617166]
+position = Vector2(1, 2)
 script = ExtResource("1_g2els")
+metadata/price = 0
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=250420044]
 zoom = Vector2(2.5, 2.5)

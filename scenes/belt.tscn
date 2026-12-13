@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ynedklesoo03" path="res://scripts/belt.gd" id="1_80u0l"]
 [ext_resource type="Texture2D" uid="uid://c4h3kt0b3r8u0" path="res://assets/Tycoon-tile_map-belts.png" id="1_frl70"]
+[ext_resource type="Script" uid="uid://b5jifavlxp3eq" path="res://scripts/belt-fix_collisions.gd" id="1_ggcs6"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_80u0l"]
 texture = ExtResource("1_frl70")
@@ -18,9 +19,14 @@ sources/1 = SubResource("TileSetAtlasSource_80u0l")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ggcs6"]
 size = Vector2(190, 11.999991)
 
-[node name="belt" type="Area2D" unique_id=1764059015]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_80u0l"]
+size = Vector2(192, 10)
+
+[node name="belt" type="StaticBody2D" unique_id=99214096]
 rotation = 3.1415927
-script = ExtResource("1_80u0l")
+collision_layer = 4
+collision_mask = 16
+script = ExtResource("1_ggcs6")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=2006442987]
 tile_set = SubResource("TileSet_jfato")
@@ -30,3 +36,12 @@ layer_0/tile_data = PackedInt32Array(-65536, 1, 0, -65535, 65537, 0, -65534, 1, 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=927251628]
 position = Vector2(96, -6.0000043)
 shape = SubResource("RectangleShape2D_ggcs6")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=561919599]
+collision_layer = 0
+collision_mask = 16
+script = ExtResource("1_80u0l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=983576157]
+position = Vector2(96, -4.0000086)
+shape = SubResource("RectangleShape2D_80u0l")
