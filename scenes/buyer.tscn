@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://ck5358ro6ljx4"]
+
+[ext_resource type="Texture2D" uid="uid://gwcckdooi1b1" path="res://assets/Tycoon-buyer-animation.png" id="1_0rqgk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t4glw"]
+atlas = ExtResource("1_0rqgk")
+region = Rect2(0, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yjywy"]
+atlas = ExtResource("1_0rqgk")
+region = Rect2(32, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n4n4t"]
+atlas = ExtResource("1_0rqgk")
+region = Rect2(0, 16, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ucfg"]
+atlas = ExtResource("1_0rqgk")
+region = Rect2(32, 16, 32, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kbiro"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t4glw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yjywy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n4n4t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ucfg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r23y5"]
+size = Vector2(26, 7.5)
+
+[node name="Buyer" type="Area2D" unique_id=1223759728]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2097408579]
+position = Vector2(0, -4)
+sprite_frames = SubResource("SpriteFrames_kbiro")
+frame = 3
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1856099683]
+position = Vector2(0, 0.25)
+shape = SubResource("RectangleShape2D_r23y5")
